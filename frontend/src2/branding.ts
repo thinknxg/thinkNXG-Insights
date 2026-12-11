@@ -8,7 +8,6 @@ export const HR_NAME = 'thinkNXG HR'
 export const PRODUCT_URL = 'https://thinknxg.com/insights'
 export const FORUM_URL = 'https://discuss.thinknxg.com'
 
-// docs.thinknxg.com has no Insights space yet, so docs links go to the product
-// page. Pages with no thinkNXG equivalent keep their upstream address.
-export const DOCS_URL = PRODUCT_URL
+export const DOCS_URL = 'https://thinknxg.com/thinknxginsights'
+// Pages with no thinkNXG equivalent keep their upstream address.
 export const SCRIPT_QUERY_DOCS_URL = 'https://docs.frappe.io/insights/querying/script-query-api'

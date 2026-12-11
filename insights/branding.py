@@ -16,9 +16,8 @@ SUPPORT_URL = "https://thinknxg.com/thinkdesk"
 FORUM_URL = "https://discuss.thinknxg.com"
 REPOSITORY_URL = "https://github.com/thinknxg/thinkNXG-Insights"
 
-# docs.thinknxg.com has no Insights space yet, so docs links go to the product
-# page. Pages with no thinkNXG equivalent keep their upstream address.
-DOCS_URL = PRODUCT_URL
+DOCS_URL = "https://thinknxg.com/thinknxginsights"
+# Pages with no thinkNXG equivalent keep their upstream address.
 MIGRATION_GUIDE_URL = "https://docs.frappe.io/insights/articles/migrate-from-v2-to-v3"
 
 

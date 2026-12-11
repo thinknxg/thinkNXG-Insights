@@ -24,8 +24,7 @@ frappe-ui in `frontend/src2/`, built with Vite.
 This repository is thinkNXG Insights, a rebrand of Frappe Insights. User-facing
 names and links live in `insights/branding.py` (backend) and
 `frontend/src2/branding.ts` (frontend); use them instead of hardcoding product
-names or URLs. docs.thinknxg.com has no Insights space yet, so documentation
-links go to https://thinknxg.com/insights.
+names or URLs. Documentation links go to https://thinknxg.com/thinknxginsights.
 
 ## Conventions
 
