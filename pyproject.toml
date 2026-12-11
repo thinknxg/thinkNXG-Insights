@@ -1,7 +1,7 @@
 [project]
 name = "insights"
 authors = [
-    { name = "Powerful Reporting Tool for Frappe Apps", email = "hello@frappe.io"}
+    { name = "thinkNXG", email = "sales@kreatao.com"}
 ]
 description = "Open Source Business Intelligence Tool"
 requires-python = ">=3.10"
@@ -84,6 +84,6 @@ indent-style = "space"
 docstring-code-format = true
 
 [project.urls]
-Homepage = "https://frappe.io/insights"
-Repository = "https://github.com/frappe/insights.git"
-"Bug Reports" = "https://github.com/frappe/insights/issues"
+Homepage = "https://thinknxg.com/insights"
+Repository = "https://github.com/thinknxg/thinkNXG-Insights"
+"Bug Reports" = "https://github.com/thinknxg/thinkNXG-Insights/issues"

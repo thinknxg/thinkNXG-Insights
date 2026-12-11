@@ -1,3 +1,4 @@
+import { ERP_NAME, HR_NAME } from '../branding'
 import { __, translatedTable } from '../translation'
 import type { UpgradeItem } from './upgrade'
 
@@ -75,7 +76,7 @@ export const features = translatedTable<Feature[]>(() => [
 	{
 		id: 'standard',
 		label: __('App Dashboards'),
-		title: __('Dashboards from ERPNext and Frappe HR'),
+		title: __('Dashboards from {0} and {1}', ERP_NAME, HR_NAME),
 		lead: [
 			__('Selling, Stock, Accounts, Payroll and more come ready to use.'),
 			__('Duplicate one to change it.'),
@@ -217,7 +218,7 @@ export const groups = translatedTable<Group[]>(() => [
 		codes: ['W2'],
 		title: __('Some workbooks are copies of a shipped dashboard'),
 		lead: [
-			__('ERPNext and Frappe HR now ship dashboards,'),
+			__('{0} and {1} now ship dashboards,', ERP_NAME, HR_NAME),
 			__('so copies of their templates get no updates.'),
 		],
 		picture: 'appDashboards',
@@ -909,8 +910,9 @@ export const SENTENCES: Partial<Record<string, Build>> = {
 	Q13(item, d, people, locale) {
 		return {
 			text: say(
-				__('Fiscal years now start on {0}, from ERPNext’s current fiscal year.'),
+				__('Fiscal years now start on {0}, from {1}’s current fiscal year.'),
 				em(formatDay(d.start, locale)),
+				{ text: ERP_NAME },
 			),
 			todo: say(__('Set Fiscal Year Start to choose.')),
 			action:

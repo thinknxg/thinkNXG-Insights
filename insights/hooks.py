@@ -3,12 +3,12 @@ import frappe
 from insights import desk_islands
 
 app_name = "insights"
-app_title = "Insights"
-app_publisher = "Frappe Technologies Pvt. Ltd."
-app_description = "Powerful Reporting Tool for Frappe Apps"
+app_title = "thinkNXG Insights"
+app_publisher = "thinkNXG"
+app_description = "Powerful Reporting Tool for thinkNXG Apps"
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
-app_email = "hello@frappe.io"
+app_email = "sales@kreatao.com"
 app_license = "GNU GPLv3"
 
 export_python_type_annotations = True
@@ -26,7 +26,7 @@ add_to_apps_screen = [
     {
         "name": "insights",
         "logo": "/assets/insights/frontend/insights-logo.png",
-        "title": "Insights",
+        "title": "thinkNXG Insights",
         "route": f"/{insights_path}",
         "has_permission": "insights.permissions.check_app_permission",
     }

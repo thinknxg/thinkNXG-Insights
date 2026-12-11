@@ -1,9 +1,9 @@
 ---
 name: frappe-insights
-description: Create, read, update and delete Frappe Insights workbooks — queries, charts and dashboards — on a Frappe site. Use when the user asks for an Insights workbook, query, chart or dashboard, or wants an existing one changed, explained or deleted, when the site runs Insights v3.50 or later.
+description: Create, read, update and delete thinkNXG Insights workbooks — queries, charts and dashboards — on a Frappe site. Use when the user asks for an Insights workbook, query, chart or dashboard, or wants an existing one changed, explained or deleted, when the site runs Insights v3.50 or later.
 ---
 
-# Frappe Insights
+# thinkNXG Insights
 
 A workbook is a set of documents: `Insights Workbook`, and inside it `Insights Query v3` (a pipeline in `operations`), `Insights Chart v3` (a `config` over one query) and `Insights Dashboard v3` (charts and filters in `items`). Every step here is a document read or write, or a whitelisted method, so it works the same from the site's assistant, MCP or frappectl. This file is the procedure. `reference/` is the contract.
 

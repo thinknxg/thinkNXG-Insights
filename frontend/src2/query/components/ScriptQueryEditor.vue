@@ -8,6 +8,7 @@ import { useIsMobile } from '../../composables/useIsMobile'
 import { workbookKey } from '../../workbook/workbook_key'
 import { attachRealtimeListener, wheneverChanges } from '../../helpers'
 import session from '../../session'
+import { SCRIPT_QUERY_DOCS_URL } from '../../branding'
 import { __ } from '../../translation'
 import { Query } from '../query'
 import QueryActions from './QueryActions.vue'
@@ -48,7 +49,7 @@ wheneverChanges(
 	},
 )
 
-const DOCS_URL = 'https://docs.frappe.io/insights/querying/script-query-api'
+const DOCS_URL = SCRIPT_QUERY_DOCS_URL
 
 function openDocs() {
 	window.open(DOCS_URL, '_blank', 'noopener')

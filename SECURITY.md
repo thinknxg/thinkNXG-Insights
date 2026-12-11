@@ -1,12 +1,12 @@
 # Security Policy
 
-The Frappe team and community take security issues in Frappe Insights seriously. To report a security issue, please email [security@frappe.io](mailto:security@frappe.io). Please do not report security issues through public GitHub issues or the forum.
+The thinkNXG team takes security issues in thinkNXG Insights seriously. To report a security issue, please use [thinkNXG Support](https://thinknxg.com/thinkdesk). Please do not report security issues through public GitHub issues or the forum.
 
-Before you report, please read our [security policy](https://frappe.io/security). It covers scope, what to include in a report, disclosure, CVE assignment and credits.
+Before you report, please read our [security policy](https://thinknxg.com/security).
 
 ## Supported Versions
 
-We provide security fixes for the following versions of Frappe Insights:
+We provide security fixes for the following versions of thinkNXG Insights:
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -19,16 +19,10 @@ If you are on a version that is no longer supported, please upgrade to a support
 
 ## Security Advisories
 
-We publish security advisories for Frappe Insights in this repository's [Security tab](https://github.com/frappe/insights/security/advisories).
+We publish security advisories for thinkNXG Insights in this repository's [Security tab](https://github.com/thinknxg/thinkNXG-Insights/security/advisories).
 
 <br>
 <br>
 <div align="center">
-	<a href="https://frappe.io" target="_blank">
-		<picture>
-			<source media="(prefers-color-scheme: light)" srcset="https://frappe.io/files/Frappe-black.png">
-			<source media="(prefers-color-scheme: dark)" srcset="https://frappe.io/files/Frappe-white.png">
-			<img src="https://frappe.io/files/Frappe-black.png" alt="Frappe Technologies" height="28"/>
-		</picture>
-	</a>
+	<a href="https://thinknxg.com" target="_blank">thinkNXG</a>
 </div>

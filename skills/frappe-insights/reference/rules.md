@@ -1,6 +1,6 @@
 # Hard rules
 
-Frappe Insights stores everything as JSON. A **query** is a linear pipeline of operations, a **chart** aggregates one query, a **dashboard** lays out charts and filters. You author that JSON. The app compiles it to ibis and runs it against the source database.
+thinkNXG Insights stores everything as JSON. A **query** is a linear pipeline of operations, a **chart** aggregates one query, a **dashboard** lays out charts and filters. You author that JSON. The app compiles it to ibis and runs it against the source database.
 
 These rules are not stylistic. If you break one, you get a broken workbook, a wrong number, or a resource the user cannot edit in the UI.
 

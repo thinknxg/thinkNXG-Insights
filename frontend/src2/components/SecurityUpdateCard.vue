@@ -3,6 +3,7 @@ import { useStorage } from '@vueuse/core'
 import { call, SidebarCard } from 'frappe-ui'
 import { computed, ref, watchEffect } from 'vue'
 import session from '../session'
+import { CLOUD_NAME } from '../branding'
 import { __ } from '../translation'
 
 type SecurityUpdate = {
@@ -46,7 +47,7 @@ const action = computed(() => {
 	const url = update.value?.frappe_cloud_url || update.value?.advisories_url
 	return {
 		label: update.value?.frappe_cloud_url
-			? __('Update from Frappe Cloud')
+			? __('Update from {0}', CLOUD_NAME)
 			: __('View Advisories'),
 		onClick: () => {
 			window.open(url, '_blank')

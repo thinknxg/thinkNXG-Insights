@@ -19,6 +19,14 @@ frappe-ui in `frontend/src2/`, built with Vite.
   working here. A change to what a whitelisted method returns is a change to them
 - `CONTEXT.md` — the glossary; use its terms in code, tickets, and commits
 
+## Branding
+
+This repository is thinkNXG Insights, a rebrand of Frappe Insights. User-facing
+names and links live in `insights/branding.py` (backend) and
+`frontend/src2/branding.ts` (frontend); use them instead of hardcoding product
+names or URLs. docs.thinknxg.com has no Insights space yet, so documentation
+links go to https://thinknxg.com/insights.
+
 ## Conventions
 
 - Run `bench` commands from the bench root, not from this app directory

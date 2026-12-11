@@ -5,6 +5,7 @@ import { showErrorToast } from '../helpers'
 import { confirmDialog } from '../helpers/confirm_dialog'
 import session from '../session'
 import FrappeCloudIcon from './Icons/FrappeCloudIcon.vue'
+import { CLOUD_NAME, DOCS_URL, FORUM_URL } from '../branding'
 import { __ } from '../translation'
 
 declare global {
@@ -29,12 +30,12 @@ export function useUserMenuOptions() {
 			{
 				label: __('Documentation'),
 				icon: h(HelpCircle),
-				onClick: () => window.open('https://docs.frappe.io/insights', '_blank'),
+				onClick: () => window.open(DOCS_URL, '_blank'),
 			},
 			{
-				label: __('Join Telegram Group'),
+				label: __('Community Forum'),
 				icon: h(MessageCircle),
-				onClick: () => window.open('https://t.me/frappeinsights', '_blank'),
+				onClick: () => window.open(FORUM_URL, '_blank'),
 			},
 		]
 
@@ -48,7 +49,7 @@ export function useUserMenuOptions() {
 		if (isFCSite) {
 			options.push({
 				icon: h(FrappeCloudIcon),
-				label: __('Login to Frappe Cloud'),
+				label: __('Login to {0}', CLOUD_NAME),
 				onClick: () => (showLoginToFCDialog.value = true),
 			})
 		}

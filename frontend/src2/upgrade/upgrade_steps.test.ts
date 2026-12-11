@@ -628,7 +628,7 @@ describe('an item sentence', () => {
 			[
 				'Q13',
 				{ start: '2024-04-01' },
-				'Fiscal years now start on 1 April, from ERPNext’s current fiscal year.',
+				'Fiscal years now start on 1 April, from thinkNXG ERP’s current fiscal year.',
 				'Set Fiscal Year Start to choose.',
 			],
 		]

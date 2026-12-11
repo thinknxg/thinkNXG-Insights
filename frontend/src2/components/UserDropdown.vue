@@ -50,8 +50,8 @@
 
 		<Dialog
 			v-model:open="showLoginToFCDialog"
-			:title="__('Login to Frappe Cloud?')"
-			:message="__('Are you sure you want to login to your Frappe Cloud dashboard?')"
+			:title="__('Login to {0}?', CLOUD_NAME)"
+			:message="__('Are you sure you want to login to your {0} dashboard?', CLOUD_NAME)"
 			:actions="[
 				{
 					label: __('Confirm'),
@@ -68,6 +68,7 @@
 import { Dropdown } from 'frappe-ui'
 import { ChevronDown } from 'lucide-vue-next'
 import session from '../session'
+import { CLOUD_NAME } from '../branding'
 import { __ } from '../translation'
 import { loggingInToFC, loginToFC, showLoginToFCDialog, useUserMenuOptions } from './user_menu'
 

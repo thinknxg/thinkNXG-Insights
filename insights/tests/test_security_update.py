@@ -44,6 +44,14 @@ class TestSecurityUpdate(InsightsIntegrationTestCase):
         )
 
     # @feature settings.security-update-notice
+    def test_a_thinknxg_release_links_to_the_thinknxg_advisories(self):
+        self.cache_update_check(org_name="thinknxg")
+        self.assertEqual(
+            get_security_update()["advisories_url"],
+            "https://github.com/thinknxg/thinkNXG-Insights/security/advisories",
+        )
+
+    # @feature settings.security-update-notice
     def test_a_check_made_before_the_site_updated_is_not_reported(self):
         """Its issue count describes the version the site ran then."""
         self.cache_update_check(current_version="0.0.1")

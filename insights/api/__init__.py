@@ -41,6 +41,8 @@ def get_security_update():
     """The Insights release with security fixes that the framework's weekly update check found."""
     from frappe.utils.frappecloud import on_frappecloud
 
+    from insights.branding import get_advisories_url, get_cloud_site_dashboard_url
+
     if frappe.get_system_settings("disable_system_update_notification"):
         return
 
@@ -58,8 +60,8 @@ def get_security_update():
                 "current_version": current_version,
                 "available_version": app["available_version"],
                 "security_issues": app["security_issues"],
-                "advisories_url": f"https://github.com/{app['org_name']}/insights/security/advisories",
-                "frappe_cloud_url": f"https://frappecloud.com/dashboard/sites/{frappe.local.site}"
+                "advisories_url": get_advisories_url(app["org_name"]),
+                "frappe_cloud_url": get_cloud_site_dashboard_url(frappe.local.site)
                 if on_frappecloud()
                 else None,
             }

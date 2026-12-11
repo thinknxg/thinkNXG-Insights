@@ -8,6 +8,7 @@ import OwnerAvatar from '../../components/OwnerAvatar.vue'
 import RunAsOwnerField from '../../charts/components/RunAsOwnerField.vue'
 import DrillActions from '../../charts/drill/DrillActions.vue'
 import { columnIcon } from '../../query/column_icon'
+import { ERP_NAME, HR_NAME } from '../../branding'
 import { __ } from '../../translation'
 import OrganizationAccessRow from '../../workbook/OrganizationAccessRow.vue'
 import type { PictureName } from '../upgrade_steps'
@@ -39,7 +40,7 @@ const SAMPLE_APP_DASHBOARDS = [
 	{ title: 'Payroll', app: 'hrms' },
 	{ title: 'Expense Claims', app: 'hrms' },
 ]
-const APP_TITLES: Record<string, string> = { erpnext: 'ERPNext', hrms: 'Frappe HR' }
+const APP_TITLES: Record<string, string> = { erpnext: ERP_NAME, hrms: HR_NAME }
 const shippingApps = createResource({
 	url: 'insights.api.upgrade.get_shipping_apps',
 	cache: 'insights_shipping_apps',
